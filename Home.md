@@ -1,9 +1,4 @@
-Welcome to the dockyard wiki!
-
-```markdown
 # Usage Guide
-
-## Quick Start Guide
 
 ### Managing Containers
 Use the `Tab` key to switch between container and image views.
